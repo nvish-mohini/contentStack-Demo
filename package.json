@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@contentstack/live-preview-utils": "^4.4.1",
+    "@rolldown/binding-win32-x64-msvc": "^1.0.1",
     "contentstack": "^3.27.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
@@ -19,11 +20,14 @@
     "@eslint/js": "^10.0.1",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.1",
+    "@vitejs/plugin-react": "^4.7.0",
     "eslint": "^10.3.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
-    "vite": "^8.0.12"
+    "vite": "^5.4.21"
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.60.4"
   }
 }
