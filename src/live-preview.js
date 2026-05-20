@@ -4,7 +4,7 @@ ContentstackLivePreview.init({
   enable: true,
   stackDetails: {
     apiKey: import.meta.env.VITE_CONTENTSTACK_API_KEY,
-    environment: "development",
+    environment: import.meta.env.VITE_CONTENTSTACK_ENVIRONMENT,
   },
   ssr: false,
 });
